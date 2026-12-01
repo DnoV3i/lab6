@@ -1,4 +1,4 @@
-﻿#include <iostream>
+#include <iostream>
 #include <string>
 using namespace std;
 
@@ -8,6 +8,17 @@ int countVowels(const string& text) {
     string vowels = "аеёиоуыэюяАЕЁИОУЫЭЮЯ";
     for (char c : text) {
         if (vowels.find(c) != string::npos) {
+            count++;
+        }
+    }
+    return count;
+}
+
+int countConsonants(const std::string& text) {
+    int count = 0;
+    string consonants = "бвгджзйклмнпрстфхцчшщБВГДЖЗЙКЛМНПРСТФХЦЧШЩ";
+    for (char c : text) {
+        if (consonants.find(c) != string::npos) {
             count++;
         }
     }
